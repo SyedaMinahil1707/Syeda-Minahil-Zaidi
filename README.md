@@ -1,7 +1,8 @@
 # 👋 Hi, I'm Minahil Zaidi  
 
 🎯 **Software Engineering Graduate | Aspiring Project Coordinator | Data Analyst**  
-📍 Karachi, Pakistan | 📧 minahils2002@gmail.com  
+📍 Karachi, Pakistan 
+## 📫 Connect With Me | minahils2002@gmail.com | www.linkedin.com/in/syeda-minahil-1a33b029b
 
 ---
 
